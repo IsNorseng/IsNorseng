@@ -1,0 +1,7 @@
+import ResourceHierarchy
+
+#print axioms ResourceHierarchy.shallow_optimum
+#print axioms ResourceHierarchy.sufficient_linear
+#print axioms ResourceHierarchy.three_halves_le_of_sufficient
+#print axioms ResourceHierarchy.capacity_infimum_two_bounds
+#print axioms ResourceHierarchy.grid_infimum_bounds
