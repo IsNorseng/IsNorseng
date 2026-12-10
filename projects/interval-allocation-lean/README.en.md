@@ -6,4 +6,6 @@ How much memory should two departments set aside if either could grow tomorrow? 
 
 **What I could measure.** Vereshchagin asked for estimates within one unit for depths 2 through 1000. My table gives bounds at all 999 depths. They meet his target at three depths. The estimates are 2 exactly at depth 2, 2.5 ± 0.5 at depth 3, and 3 ± 1 at depth 4. [Data](RESULTS.csv) · [Correspondence, in Russian](docs/author-feedback.md)
 
+**Depth five.** The full game has proven bounds of 2 and 37/8. In nine four-round request families with five known clients and a budget of 8, a manager with 16 cells can place each grant before learning which branch grows next. Whether a normalized capacity of 2 suffices in the full game remains open. [Full-game bound](verification/depth5-upper37/depth5_37_over_8.md) · [Families and certificates](verification/depth5-k8-four-rounds/REPORT.md)
+
 I’m a master’s student in economics at SPbPU. I used AI to help develop proofs, write code and check the data. I compare the scope of this project to the research component of a master’s thesis. [AI disclosure](AI_DISCLOSURE.md) · [Mathematical report](RESEARCH_REPORT.md) · [Reproduction instructions](METHODOLOGY.md)

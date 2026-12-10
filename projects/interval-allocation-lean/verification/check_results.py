@@ -35,6 +35,8 @@ def main():
         lower, upper, midpoint, error = (Fraction(row[field]) for field in fields[1:])
         if lower != 2 or upper < lower or 2 * midpoint != upper + lower or 2 * error != upper - lower:
             raise ValueError(f"Invalid enclosure arithmetic at depth {depth}")
+        if depth == 5 and upper != Fraction(37, 8):
+            raise ValueError("Depth five differs from the certified reserve construction")
         if error <= 1:
             qualifying.append(depth)
     if qualifying != [2, 3, 4]:

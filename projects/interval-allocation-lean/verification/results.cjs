@@ -104,6 +104,8 @@ for (let d = 2; d <= 1000; d++) {
   while (reverse.at(-1) !== 1n) reverse.push(parent.get(reverse.at(-1)));
   let u = min(refine(previousThresholds(n)), refine(reverse.reverse()));
   if (d <= 4) u = min(u, BigInt(d)*unit);
+  // Depth five: a base of length 2 and 21 reserve cells of length 1/8.
+  if (d === 5) u = min(u, 37n * unit / 8n);
   if (d >= 4) {
     u = min(u,(n/4n+2n)*unit);
     u = min(u,bounds.get(d-2)+4n*unit);
